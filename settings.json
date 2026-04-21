@@ -1,0 +1,11 @@
+{
+    "ticketTitle": "🎫 Suporte Ticket",
+    "ticketDescription": "Precisa de ajuda? Clique no botão abaixo para abrir um ticket e falar com nossa equipe!",
+    "ticketColor": "Blue",
+    "buttonLabel": "Abrir Ticket",
+    "buttonEmoji": "✉️",
+    "logChannelId": "1481065596560085117",
+    "ticketBanner": "https://media.discordapp.net/attachments/1478786979243229367/1478870497218396300/image.png?ex=69b1e1fa&is=69b0907a&hm=36d0eff33b7a458e19e63b7dd34d3e5a5b722e7f12796a16d2026fc7593f58b7&=&format=webp&quality=lossless.png",
+    "ticketThumbnail": "https://media.discordapp.net/attachments/1326580051205947513/1420412864715296818/Rockstar-Logo-PNG.png?ex=69b17890&is=69b02710&hm=2c2e244ed44e09561d021e74c323625e0ea5d43d76581916b82aaecbe22c8726&=&format=webp&quality=lossless&width=702&height=647.png",
+    "staffRoleId": "1413267879947800588"
+}
